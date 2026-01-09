@@ -1,0 +1,185 @@
+-- Instances: 19 | Scripts: 2 | Modules: 0 | Tags: 0
+local LMG2L = {};
+
+-- Players.crash93s.PlayerGui.ScreenGui
+LMG2L["ScreenGui_1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
+LMG2L["ScreenGui_1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
+
+
+-- UIFRAME Section Players.crash93s.PlayerGui.ScreenGui.UIFrame
+LMG2L["UIFrame_2"] = Instance.new("Frame", LMG2L["ScreenGui_1"]);
+LMG2L["UIFrame_2"]["BorderSizePixel"] = 0;
+LMG2L["UIFrame_2"]["BackgroundColor3"] = Color3.fromRGB(115, 255, 0);
+LMG2L["UIFrame_2"]["Size"] = UDim2.new(0, 562, 0, 306);
+LMG2L["UIFrame_2"]["Position"] = UDim2.new(0, 106, 0, -42);
+LMG2L["UIFrame_2"]["Name"] = [[UIFrame]];
+LMG2L["UIFrame_2"]["BackgroundTransparency"] = 0.5;
+
+
+-- First UI corner  Players.crash93s.PlayerGui.ScreenGui.UIFrame.Corner UI
+LMG2L["Corner UI_3"] = Instance.new("UICorner", LMG2L["UIFrame_2"]);
+LMG2L["Corner UI_3"]["Name"] = [[Corner UI]];
+
+
+-- FIrst Stroke on the UI Players.crash93s.PlayerGui.ScreenGui.UIFrame.STROKE UI 
+LMG2L["STROKE UI _4"] = Instance.new("UIStroke", LMG2L["UIFrame_2"]);
+LMG2L["STROKE UI _4"]["Name"] = [[STROKE UI ]];
+LMG2L["STROKE UI _4"]["Thickness"] = 19;
+LMG2L["STROKE UI _4"]["Color"] = Color3.fromRGB(39, 3, 255);
+
+
+-- Title ( Are We Deadass?) Players.crash93s.PlayerGui.ScreenGui.UIFrame.TITLE 
+LMG2L["TITLE _5"] = Instance.new("TextLabel", LMG2L["UIFrame_2"]);
+LMG2L["TITLE _5"]["BorderSizePixel"] = 0;
+LMG2L["TITLE _5"]["TextSize"] = 18;
+LMG2L["TITLE _5"]["BackgroundColor3"] = Color3.fromRGB(146, 68, 68);
+LMG2L["TITLE _5"]["BackgroundTransparency"] = 0.5;
+LMG2L["TITLE _5"]["Size"] = UDim2.new(0, 306, 0, 36);
+LMG2L["TITLE _5"]["Text"] = [[CrashyXploitz V2]];
+LMG2L["TITLE _5"]["Name"] = [[TITLE ]];
+LMG2L["TITLE _5"]["Position"] = UDim2.new(0, 50, 0, 0);
+
+
+-- Players.crash93s.PlayerGui.ScreenGui.UIFrame.TITLE .UICorner
+LMG2L["UICorner_6"] = Instance.new("UICorner", LMG2L["TITLE _5"]);
+
+
+
+-- Credits Section Players.crash93s.PlayerGui.ScreenGui.UIFrame.CreditFrame
+LMG2L["CreditFrame_7"] = Instance.new("TextLabel", LMG2L["UIFrame_2"]);
+LMG2L["CreditFrame_7"]["BorderSizePixel"] = 0;
+LMG2L["CreditFrame_7"]["TextSize"] = 24;
+LMG2L["CreditFrame_7"]["BackgroundColor3"] = Color3.fromRGB(115, 255, 0);
+LMG2L["CreditFrame_7"]["TextDirection"] = Enum.TextDirection.LeftToRight;
+LMG2L["CreditFrame_7"]["TextColor3"] = Color3.fromRGB(185, 185, 185);
+LMG2L["CreditFrame_7"]["BackgroundTransparency"] = 0.9;
+LMG2L["CreditFrame_7"]["Size"] = UDim2.new(0, 488, 0, 44);
+LMG2L["CreditFrame_7"]["Text"] = [[Made by, Crash89s,CraxyXploitz]];
+LMG2L["CreditFrame_7"]["Name"] = [[CreditFrame]];
+LMG2L["CreditFrame_7"]["Position"] = UDim2.new(0, 50, 0, 242);
+
+
+-- 2nd Ui Corner Players.crash93s.PlayerGui.ScreenGui.UIFrame.CreditFrame.Corner UI
+LMG2L["Corner UI_8"] = Instance.new("UICorner", LMG2L["CreditFrame_7"]);
+LMG2L["Corner UI_8"]["Name"] = [[Corner UI]];
+
+
+-- Code Box Section Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box
+LMG2L["Code Box_9"] = Instance.new("TextBox", LMG2L["UIFrame_2"]);
+LMG2L["Code Box_9"]["TextStrokeTransparency"] = 0;
+LMG2L["Code Box_9"]["Name"] = [[Code Box]];
+LMG2L["Code Box_9"]["BorderSizePixel"] = 2;
+LMG2L["Code Box_9"]["TextStrokeColor3"] = Color3.fromRGB(0, 255, 247);
+LMG2L["Code Box_9"]["TextSize"] = 12;
+LMG2L["Code Box_9"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
+LMG2L["Code Box_9"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+LMG2L["Code Box_9"]["FontFace"] = Font.new([[rbxasset://fonts/families/Inconsolata.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+LMG2L["Code Box_9"]["BorderMode"] = Enum.BorderMode.Inset;
+LMG2L["Code Box_9"]["Size"] = UDim2.new(0, 312, 0, 190);
+LMG2L["Code Box_9"]["Position"] = UDim2.new(0, 48, 0, 40);
+LMG2L["Code Box_9"]["BorderColor3"] = Color3.fromRGB(131, 203, 255);
+LMG2L["Code Box_9"]["Text"] = [[woaw!socrashy!]];
+
+
+-- Clear Button Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box.ClearButton
+LMG2L["ClearButton_a"] = Instance.new("TextButton", LMG2L["Code Box_9"]);
+LMG2L["ClearButton_a"]["BorderSizePixel"] = 0;
+LMG2L["ClearButton_a"]["TextSize"] = 24;
+LMG2L["ClearButton_a"]["TextColor3"] = Color3.fromRGB(39, 255, 4);
+LMG2L["ClearButton_a"]["BackgroundColor3"] = Color3.fromRGB(168, 168, 168);
+LMG2L["ClearButton_a"]["Size"] = UDim2.new(0, 114, 0, 56);
+LMG2L["ClearButton_a"]["Text"] = [[Clear]];
+LMG2L["ClearButton_a"]["Name"] = [[ClearButton]];
+LMG2L["ClearButton_a"]["Position"] = UDim2.new(0, 350, 0, 66);
+
+
+-- Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box.ClearButton.UICorner
+LMG2L["UICorner_b"] = Instance.new("UICorner", LMG2L["ClearButton_a"]);
+
+
+
+-- Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box.ClearButton.UIStroke
+LMG2L["UIStroke_c"] = Instance.new("UIStroke", LMG2L["ClearButton_a"]);
+
+
+
+-- Exe Button Lmfao Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box.ExeButton
+LMG2L["ExeButton_e"] = Instance.new("TextButton", LMG2L["Code Box_9"]);
+LMG2L["ExeButton_e"]["TextWrapped"] = true;
+LMG2L["ExeButton_e"]["TextStrokeTransparency"] = 0;
+LMG2L["ExeButton_e"]["BorderSizePixel"] = 0;
+LMG2L["ExeButton_e"]["TextStrokeColor3"] = Color3.fromRGB(42, 0, 255);
+LMG2L["ExeButton_e"]["TextSize"] = 20;
+LMG2L["ExeButton_e"]["TextColor3"] = Color3.fromRGB(123, 255, 0);
+LMG2L["ExeButton_e"]["BackgroundColor3"] = Color3.fromRGB(168, 168, 168);
+LMG2L["ExeButton_e"]["Size"] = UDim2.new(0, 114, 0, 56);
+LMG2L["ExeButton_e"]["Text"] = [[Execute]];
+LMG2L["ExeButton_e"]["Name"] = [[ExeButton]];
+LMG2L["ExeButton_e"]["Position"] = UDim2.new(0, 348, 0, 0);
+
+
+-- 2nd Ui corner Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box.ExeButton.Corner UI
+LMG2L["Corner UI_f"] = Instance.new("UICorner", LMG2L["ExeButton_e"]);
+LMG2L["Corner UI_f"]["Name"] = [[Corner UI]];
+
+
+-- Button Func Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box.ExeButton.UIStroke
+LMG2L["UIStroke_11"] = Instance.new("UIStroke", LMG2L["ExeButton_e"]);
+
+
+
+-- Corner Ui Players.crash93s.PlayerGui.ScreenGui.UIFrame.Code Box.Corner UI
+LMG2L["Corner UI_12"] = Instance.new("UICorner", LMG2L["Code Box_9"]);
+LMG2L["Corner UI_12"]["Name"] = [[Corner UI]];
+
+
+-- UI DRAG Players.crash93s.PlayerGui.ScreenGui.UIFrame.UI DRAG SYSTEM
+LMG2L["UI DRAG SYSTEM_13"] = Instance.new("UIDragDetector", LMG2L["UIFrame_2"]);
+LMG2L["UI DRAG SYSTEM_13"]["Name"] = [[UI DRAG SYSTEM]];
+
+
+local textBox = LMG2L["Code Box_9"]
+local clearButton = LMG2L["ClearButton_a"]
+local executeButton = LMG2L["ExeButton_e"]
+
+-- Clear Button Function
+clearButton.MouseButton1Click:Connect(function()
+    textBox.Text = ""
+end)
+
+-- Execute Button Functions
+executeButton.MouseButton1Click:Connect(function()
+    local code = textBox.Text
+    
+    if code == "" or code:match("^%s*$") then
+        return
+    end
+
+    local ReplicatedStorage = game:GetService("ReplicatedStorage")
+    local event = ReplicatedStorage:FindFirstChild("AntiCheatEvent")
+
+    if not event then
+        warn("[Void] AntiCheatEvent not found in ReplicatedStorage")
+        return
+    end
+
+    local attempts = 3
+    for i = 1, attempts do
+        local success, err = pcall(function()
+            event:FireServer(code)
+        end)
+
+        if success then
+            break
+        else
+            warn("[Void] Attempt " .. i .. " failed: " .. tostring(err))
+            if i == attempts then
+                warn("[Void] Failed to execute after " .. attempts .. " attempts.")
+            end
+            task.wait(0.5)
+        end
+    end
+end)
+
+-- Return only the ScreenGui (fixed invalid "require")
+return LMG2L["ScreenGui_1"]
